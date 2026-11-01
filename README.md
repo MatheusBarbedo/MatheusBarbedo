@@ -16,11 +16,14 @@ Senior full stack developer at **Autoglass** since 2021, based in Vitória, Braz
 | Project | What it is | Stack |
 |---|---|---|
 | [context-saver](https://github.com/MatheusBarbedo/context-saver) | Token saver for AI coding agents: a hook compresses verbose command output and keeps the exit code | Node.js, zero dependencies |
+| [memory-saver](https://github.com/MatheusBarbedo/memory-saver) | Local markdown memory for Claude Code, delivered by hooks: a summary at session start and pointers when a topic comes up | Node.js, zero dependencies |
+| claude-kit | My Claude Code kit: a skill and agent catalog with an orchestrator that activates only what each task needs, plus a tested installer (private) | Node.js, zero dependencies |
 | [Copylândia](https://github.com/MatheusBarbedo/copylandia-backend) | Self-service printing kiosk with Pix checkout and payment webhook (capstone) | .NET 8, Angular, EF Core |
 | [Hub CZN](https://github.com/sostenesfreitas/hub-czn/pulls?q=is%3Apr+author%3AMatheusBarbedo) | Open source contribution: the deck builder section of a game optimizer, five merged pull requests | Tauri 2, React, TypeScript |
 | [RPG VTT](https://github.com/MatheusBarbedo/RPG-VVT) | Virtual tabletop with real-time chat, dice, grid map, tokens and fog of war | Node.js, Socket.IO, SQLite |
 | [e7-shop-refresher](https://github.com/MatheusBarbedo/e7-shop-refresher) | Game shop automation with a GUI, OCR and an installer | Python, ADB, Tesseract |
 | Nosso Dinheiro | Desktop finance app for couples with expense splitting and budgets (private) | Tauri 2, React, Supabase |
+| Boteco do Baralho | 3D Brazilian card game for Steam, in development: online matches with friends, bots at four levels, rules covered by over 200 tests (private) | Unity 6, C#, Steamworks |
 | limbus-companion | Desktop companion that reads live game state and automates runs (private) | Tauri 2, Vue 3, C++ |
 
 More on the [portfolio](https://matheusbarbedo.github.io/projetos.html).
